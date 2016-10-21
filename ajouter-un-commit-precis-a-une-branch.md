@@ -6,6 +6,6 @@ Pour ajouter le commit d42c389f à la branch B (même si le commit a été fait 
 
 On peut toujours annuler un cherry-pick en cours avec `git cherry-pick --abort`
 ***
-[Home](hHe)
+[Home](Home)
 ***
 [rebase]: rebase-et-conflits
